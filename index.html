@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alex Morgan – Computer Engineer CV</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --ink: #0d0d0d;
+      --paper: #f5f0e8;
+      --accent: #ff4f1f;
+      --muted: #7a7060;
+      --line: #c8bfae;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Space Mono', monospace;
+      font-size: 13px;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    h1, h2, h3, .syne { font-family: 'Syne', sans-serif; }
+
+    /* Animated reveal */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .reveal { animation: fadeUp 0.6s ease both; }
+    .d1 { animation-delay: 0.05s; }
+    .d2 { animation-delay: 0.15s; }
+    .d3 { animation-delay: 0.25s; }
+    .d4 { animation-delay: 0.35s; }
+    .d5 { animation-delay: 0.45s; }
+    .d6 { animation-delay: 0.55s; }
+    .d7 { animation-delay: 0.65s; }
+
+    /* Sidebar stripe */
+    .sidebar-stripe {
+      background: var(--ink);
+      color: var(--paper);
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      letter-spacing: 0.25em;
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 11px;
+      text-transform: uppercase;
+      padding: 24px 10px;
+      min-height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      position: relative;
+    }
+    .sidebar-stripe::after {
+      content: '';
+      position: absolute;
+      right: 0; top: 30px; bottom: 30px;
+      width: 2px;
+      background: var(--accent);
+    }
+
+    .section-title {
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 10px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+    }
+
+    .skill-pill {
+      display: inline-block;
+      border: 1px solid var(--ink);
+      padding: 2px 10px;
+      font-size: 11px;
+      margin: 3px 3px 3px 0;
+      transition: background 0.2s, color 0.2s;
+      cursor: default;
+    }
+    .skill-pill:hover {
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .job-title {
+      font-family: 'Syne', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .timeline-dot {
+      width: 8px; height: 8px;
+      background: var(--accent);
+      border-radius: 50%;
+      flex-shrink: 0;
+      margin-top: 5px;
+    }
+
+    .bar-bg {
+      height: 3px;
+      background: var(--line);
+      position: relative;
+      overflow: hidden;
+    }
+    .bar-fill {
+      position: absolute;
+      left: 0; top: 0; height: 100%;
+      background: var(--accent);
+      animation: barGrow 1s ease both;
+      animation-delay: 0.8s;
+    }
+    @keyframes barGrow {
+      from { width: 0 !important; }
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+      font-size: 12px;
+    }
+
+    .tag {
+      font-size: 10px;
+      font-family: 'Syne', sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      background: var(--ink);
+      color: var(--paper);
+      padding: 1px 6px;
+    }
+
+    @media print {
+      body { font-size: 11px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Outer wrapper -->
+<div class="max-w-5xl mx-auto" style="min-height:100vh; padding: 32px 16px;">
+
+  <!-- HEADER -->
+  <header class="reveal d1" style="border: 2px solid var(--ink); margin-bottom: 0; position:relative; overflow:hidden;">
+    <div class="flex">
+      <!-- Vertical stripe -->
+      <div class="sidebar-stripe" style="width:44px; flex-shrink:0;">
+        CV &nbsp;·&nbsp; 2026
+      </div>
+
+      <!-- Name block -->
+      <div style="padding: 28px 32px 20px; flex:1;">
+        <div style="font-family:'Syne',sans-serif; font-size:10px; letter-spacing:0.4em; text-transform:uppercase; color:var(--muted); margin-bottom:6px;">
+          Computer Engineer
+        </div>
+        <h1 style="font-size: clamp(36px, 6vw, 64px); font-weight:800; line-height:1; letter-spacing:-1px; margin-bottom: 12px;">
+          Laxmi<br><span style="color:var(--accent);">Kandel</span>
+        </h1>
+        <p style="max-width:480px; color:var(--muted); font-size:12px; line-height:1.7;">
+          Full-stack systems thinker with 7+ years engineering scalable software and embedded platforms. Passionate about clean architecture, performance, and building things that actually work.
+        </p>
+      </div>
+
+      <!-- Contact block -->
+      <div style="padding: 28px 28px 20px; border-left: 1px solid var(--line); min-width: 220px; flex-shrink:0;">
+        <div class="section-title">Contact</div>
+        <div class="contact-row">
+          <span style="color:var(--accent);">✉</span>
+          <span>laxmisaystoyou@gmail.com</span>
+        </div>
+        <div class="contact-row">
+          <span style="color:var(--accent);">☎</span>
+          <span>9840286387</span>
+        </div>
+        <div class="contact-row">
+          <span style="color:var(--accent);">⌘</span>
+          <span>github.com/laxmikandel/</span>
+        </div>
+        <div class="contact-row">
+          <span style="color:var(--accent);">◎</span>
+          <span>Kathmandu, Nepal</span>
+        </div>
+        <div class="contact-row">
+          <span style="color:var(--accent);">↗</span>
+          <span>quora.com/profile/Laxmi-Kandel</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Accent bar -->
+    <div style="height:4px; background: repeating-linear-gradient(90deg, var(--accent) 0, var(--accent) 18px, var(--ink) 18px, var(--ink) 20px);"></div>
+  </header>
+
+  <!-- BODY: two columns -->
+  <div class="flex" style="border: 2px solid var(--ink); border-top: none; gap:0;">
+
+    <!-- LEFT COLUMN -->
+    <div style="flex: 0 0 300px; border-right: 1px solid var(--line); padding: 28px 24px;">
+
+      <!-- Skills -->
+      <section class="reveal d2" style="margin-bottom: 28px;">
+        <div class="section-title">Technical Skills</div>
+
+        <div style="margin-bottom:14px;">
+          <div style="font-family:'Syne',sans-serif; font-weight:700; font-size:11px; margin-bottom:8px;">Languages</div>
+          <div>
+            <span class="skill-pill">C / C++</span>
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">TypeScript</span>
+            <span class="skill-pill">Go</span>
+            <span class="skill-pill">Rust</span>
+            <span class="skill-pill">Java</span>
+            <span class="skill-pill">SQL</span>
+          </div>
+        </div>
+
+        <div style="margin-bottom:14px;">
+          <div style="font-family:'Syne',sans-serif; font-weight:700; font-size:11px; margin-bottom:8px;">Frameworks & Libs</div>
+          <div>
+            <span class="skill-pill">React</span>
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">FastAPI</span>
+            <span class="skill-pill">Django</span>
+            <span class="skill-pill">gRPC</span>
+            <span class="skill-pill">TailwindCSS</span>
+          </div>
+        </div>
+
+        <div>
+          <div style="font-family:'Syne',sans-serif; font-weight:700; font-size:11px; margin-bottom:8px;">Platforms & Tools</div>
+          <div>
+            <span class="skill-pill">Linux</span>
+            <span class="skill-pill">Docker</span>
+            <span class="skill-pill">Kubernetes</span>
+            <span class="skill-pill">AWS</span>
+            <span class="skill-pill">GCP</span>
+            <span class="skill-pill">Git</span>
+            <span class="skill-pill">RTOS</span>
+            <span class="skill-pill">FPGA</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Proficiency bars -->
+      <section class="reveal d3" style="margin-bottom: 28px;">
+        <div class="section-title">Proficiency</div>
+
+        <div style="margin-bottom: 10px;">
+          <div class="flex justify-between" style="margin-bottom:4px; font-size:11px;">
+            <span>Systems Programming</span><span style="color:var(--muted);">95%</span>
+          </div>
+          <div class="bar-bg"><div class="bar-fill" style="width:95%;"></div></div>
+        </div>
+        <div style="margin-bottom: 10px;">
+          <div class="flex justify-between" style="margin-bottom:4px; font-size:11px;">
+            <span>Backend / APIs</span><span style="color:var(--muted);">90%</span>
+          </div>
+          <div class="bar-bg"><div class="bar-fill" style="width:90%;"></div></div>
+        </div>
+        <div style="margin-bottom: 10px;">
+          <div class="flex justify-between" style="margin-bottom:4px; font-size:11px;">
+            <span>Frontend Engineering</span><span style="color:var(--muted);">80%</span>
+          </div>
+          <div class="bar-bg"><div class="bar-fill" style="width:80%;"></div></div>
+        </div>
+        <div style="margin-bottom: 10px;">
+          <div class="flex justify-between" style="margin-bottom:4px; font-size:11px;">
+            <span>Embedded / Hardware</span><span style="color:var(--muted);">75%</span>
+          </div>
+          <div class="bar-bg"><div class="bar-fill" style="width:75%;"></div></div>
+        </div>
+        <div>
+          <div class="flex justify-between" style="margin-bottom:4px; font-size:11px;">
+            <span>ML / Data Pipelines</span><span style="color:var(--muted);">65%</span>
+          </div>
+          <div class="bar-bg"><div class="bar-fill" style="width:65%;"></div></div>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section class="reveal d4" style="margin-bottom: 28px;">
+        <div class="section-title">Education</div>
+
+        <div style="margin-bottom: 16px;">
+          <div class="job-title" style="font-size:13px;">M.Sc. Computer Engineering</div>
+          <div style="color:var(--accent); font-size:11px; font-weight:700; font-family:'Syne',sans-serif;">Stanford University</div>
+          <div style="color:var(--muted); font-size:11px;">2017 – 2019 &nbsp;·&nbsp; GPA 3.9</div>
+          <div style="font-size:11px; margin-top:4px; color:var(--muted);">Thesis: Real-time OS scheduling for heterogeneous multi-core SoCs</div>
+        </div>
+
+        <div>
+          <div class="job-title" style="font-size:13px;">B.Eng. Computer Science</div>
+          <div style="color:var(--accent); font-size:11px; font-weight:700; font-family:'Syne',sans-serif;">UC Berkeley</div>
+          <div style="color:var(--muted); font-size:11px;">2013 – 2017 &nbsp;·&nbsp; GPA 3.8</div>
+        </div>
+      </section>
+
+      <!-- Certifications -->
+      <section class="reveal d5">
+        <div class="section-title">Certifications</div>
+        <div style="display:flex; flex-direction:column; gap:8px;">
+          <div style="border: 1px solid var(--line); padding: 8px 10px;">
+            <div style="font-family:'Syne',sans-serif; font-weight:700; font-size:12px;">AWS Solutions Architect</div>
+            <div style="color:var(--muted); font-size:11px;">Amazon Web Services · 2023</div>
+          </div>
+          <div style="border: 1px solid var(--line); padding: 8px 10px;">
+            <div style="font-family:'Syne',sans-serif; font-weight:700; font-size:12px;">CKA – Kubernetes Admin</div>
+            <div style="color:var(--muted); font-size:11px;">CNCF · 2022</div>
+          </div>
+          <div style="border: 1px solid var(--line); padding: 8px 10px;">
+            <div style="font-family:'Syne',sans-serif; font-weight:700; font-size:12px;">Google Cloud Professional</div>
+            <div style="color:var(--muted); font-size:11px;">Google · 2021</div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div style="flex:1; padding: 28px 28px;">
+
+      <!-- Experience -->
+      <section class="reveal d3" style="margin-bottom: 32px;">
+        <div class="section-title">Experience</div>
+
+        <!-- Job 1 -->
+        <div style="display:flex; gap:14px; margin-bottom:24px;">
+          <div class="timeline-dot"></div>
+          <div style="flex:1;">
+            <div class="flex justify-between align-items-start flex-wrap" style="gap:6px; margin-bottom:4px;">
+              <div class="job-title">Senior Software Engineer</div>
+              <span class="tag">2022 – Present</span>
+            </div>
+            <div style="color:var(--accent); font-family:'Syne',sans-serif; font-weight:700; font-size:12px; margin-bottom:8px;">
+              Stripe — San Francisco, CA
+            </div>
+            <ul style="list-style:none; display:flex; flex-direction:column; gap:5px;">
+              <li style="padding-left:12px; position:relative;">
+                <span style="position:absolute;left:0;color:var(--accent);">›</span>
+                Architected a distributed payment-retry system handling 4M+ transactions/day with 99.99% uptime.
+              </li>
+              <li style="padding-left:12px; position:relative;">
+                <span style="position:absolute;left:0;color:var(--accent);">›</span>
+                Reduced API P99 latency by 42% via gRPC streaming and intelligent connection pooling.
+              </li>
+              <li style="padding-left:12px; position:relative;">
+                <span style="position:absolute;left:0;color:var(--accent);">›</span>
+                Led a team of 6 engineers across backend, infra, and data reliability workstreams.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Job 2 -->
+        <div style="display:flex; gap:14px; margin-bottom:24px;">
+          <div class="timeline-dot"></div>
+          <div style="flex:1;">
+            <div class="flex justify-between flex-wrap" style="gap:6px; margin-bottom:4px;">
+              <div class="job-title">Software Engineer II</div>
+              <span class="tag">2020 – 2022</span>
+            </div>
+            <div style="color:var(--accent); font-family:'Syne',sans-serif; font-weight:700; font-size:12px; margin-bottom:8px;">
+              NVIDIA — Santa Clara, CA
+            </div>
+            <ul style="list-style:none; display:flex; flex-direction:column; gap:5px;">
+              <li style="padding-left:12px; position:relative;">
+                <span style="position:absolute;left:0;color:var(--accent);">›</span>
+                Developed CUDA kernel optimisations for matrix-multiply ops; 3× throughput on A100 GPUs.
+              </li>
+              <li style="padding-left:12px; position:relative;">
+                <span style="position:absolute;left:0;color:var(--accent);">›</span>
+                Built an FPGA-based hardware emulation harness cutting silicon validation time by 60%.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Job 3 -->
+        <div style="display:flex; gap:14px; margin-bottom:24px;">
+          <div class="timeline-dot"></div>
+          <div style="flex:1;">
+            <div class="flex justify-between flex-wrap" style="gap:6px; margin-bottom:4px;">
+              <div class="job-title">Embedded Systems Engineer</div>
+              <span class="tag">2019 – 2020</span>
+            </div>
+            <div style="color:var(--accent); font-family:'Syne',sans-serif; font-weight:700; font-size:12px; margin-bottom:8px;">
+              SpaceX — Hawthorne, CA
+            </div>
+            <ul style="list-style:none; display:flex; flex-direction:column; gap:5px;">
+              <li style="padding-left:12px; position:relative;">
+                <span style="position:absolute;left:0;color:var(--accent);">›</span>
+                Designed fault-tolerant RTOS scheduler for Starship avionics running on bare-metal ARM Cortex-M7.
+              </li>
+              <li style="padding-left:12px; position:relative;">
+                <span style="position:absolute;left:0;color:var(--accent);">›</span>
+                Wrote C firmware for sensor fusion (IMU + LiDAR) achieving sub-5ms interrupt latency.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Job 4 -->
+        <div style="display:flex; gap:14px;">
+          <div class="timeline-dot"></div>
+          <div style="flex:1;">
+            <div class="flex justify-between flex-wrap" style="gap:6px; margin-bottom:4px;">
+              <div class="job-title">Software Intern</div>
+              <span class="tag">Summer 2018</span>
+            </div>
+            <div style="color:var(--accent); font-family:'Syne',sans-serif; font-weight:700; font-size:12px; margin-bottom:8px;">
+              Google — Mountain View, CA
+            </div>
+            <ul style="list-style:none; display:flex; flex-direction:column; gap:5px;">
+              <li style="padding-left:12px; position:relative;">
+                <span style="position:absolute;left:0;color:var(--accent);">›</span>
+                Built a Chrome DevTools performance profiler panel adopted by 2000+ internal engineers.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="reveal d5" style="margin-bottom: 32px;">
+        <div class="section-title">Key Projects</div>
+
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:12px;">
+
+          <div style="border: 1px solid var(--line); padding: 14px;">
+            <div style="font-family:'Syne',sans-serif; font-weight:700; font-size:13px; margin-bottom:4px;">NanoKernel</div>
+            <div style="color:var(--muted); font-size:11px; margin-bottom:6px;">Preemptive RTOS kernel in < 4 KB flash for ARM Cortex-M</div>
+            <div>
+              <span class="skill-pill" style="font-size:10px;">C</span>
+              <span class="skill-pill" style="font-size:10px;">ARM</span>
+              <span class="skill-pill" style="font-size:10px;">RTOS</span>
+            </div>
+          </div>
+
+          <div style="border: 1px solid var(--line); padding: 14px;">
+            <div style="font-family:'Syne',sans-serif; font-weight:700; font-size:13px; margin-bottom:4px;">FluxDB</div>
+            <div style="color:var(--muted); font-size:11px; margin-bottom:6px;">Append-only time-series DB with LSM tree; 1M writes/sec</div>
+            <div>
+              <span class="skill-pill" style="font-size:10px;">Go</span>
+              <span class="skill-pill" style="font-size:10px;">LSM</span>
+              <span class="skill-pill" style="font-size:10px;">gRPC</span>
+            </div>
+          </div>
+
+          <div style="border: 1px solid var(--line); padding: 14px;">
+            <div style="font-family:'Syne',sans-serif; font-weight:700; font-size:13px; margin-bottom:4px;">EdgeVision</div>
+            <div style="color:var(--muted); font-size:11px; margin-bottom:6px;">Real-time object detection on Raspberry Pi using TensorFlow Lite</div>
+            <div>
+              <span class="skill-pill" style="font-size:10px;">Python</span>
+              <span class="skill-pill" style="font-size:10px;">TFLite</span>
+              <span class="skill-pill" style="font-size:10px;">OpenCV</span>
+            </div>
+          </div>
+
+          <div style="border: 1px solid var(--line); padding: 14px;">
+            <div style="font-family:'Syne',sans-serif; font-weight:700; font-size:13px; margin-bottom:4px;">DevPanel</div>
+            <div style="color:var(--muted); font-size:11px; margin-bottom:6px;">Browser-based system dashboard with live kernel metrics via WebSocket</div>
+            <div>
+              <span class="skill-pill" style="font-size:10px;">React</span>
+              <span class="skill-pill" style="font-size:10px;">Rust</span>
+              <span class="skill-pill" style="font-size:10px;">WS</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Awards & Interests -->
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px;" class="reveal d6">
+
+        <section>
+          <div class="section-title">Awards</div>
+          <div style="display:flex; flex-direction:column; gap:6px;">
+            <div style="font-size:11px;"><span style="color:var(--accent); font-weight:700;">›</span> &nbsp;ACM ICPC World Finalist – 2018</div>
+            <div style="font-size:11px;"><span style="color:var(--accent); font-weight:700;">›</span> &nbsp;HackMIT Grand Prize – 2017</div>
+            <div style="font-size:11px;"><span style="color:var(--accent); font-weight:700;">›</span> &nbsp;Dean's List – UC Berkeley, 4× consecutive</div>
+            <div style="font-size:11px;"><span style="color:var(--accent); font-weight:700;">›</span> &nbsp;Best Paper – IEEE RTAS 2021</div>
+          </div>
+        </section>
+
+        <section>
+          <div class="section-title">Interests</div>
+          <div style="display:flex; flex-direction:column; gap:6px;">
+            <div style="font-size:11px;"><span style="color:var(--accent); font-weight:700;">›</span> &nbsp;Open-source contributor (Linux kernel)</div>
+            <div style="font-size:11px;"><span style="color:var(--accent); font-weight:700;">›</span> &nbsp;Amateur radio (Extra class licensed)</div>
+            <div style="font-size:11px;"><span style="color:var(--accent); font-weight:700;">›</span> &nbsp;Rock climbing & trail running</div>
+            <div style="font-size:11px;"><span style="color:var(--accent); font-weight:700;">›</span> &nbsp;Writing at alexmorgan.dev/blog</div>
+          </div>
+        </section>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="reveal d7" style="border: 2px solid var(--ink); border-top: none; padding: 10px 24px; display:flex; justify-content:space-between; align-items:center;">
+    <span style="font-size:10px; color:var(--muted);">References available upon request</span>
+    <span style="font-size:10px; color:var(--muted); font-family:'Syne',sans-serif; font-weight:700; letter-spacing:0.2em;">Laxmi Kandel · CV 2026</span>
+    <span style="font-size:10px; color:var(--muted);">github.com/laxmikandel</span>
+  </div>
+
+</div>
+
+</body>
+</html>
